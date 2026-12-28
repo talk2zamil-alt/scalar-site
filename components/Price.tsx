@@ -1,7 +1,7 @@
 import WhatsAppLink from "@/components/WhatsAppLink";
 import { bookingWebsite } from "@/lib/site";
 
-// The Booking Website offer. Shown on the home page and the Services page.
+// The Booking Website offer. Shown on the Services page.
 export default function Price() {
   return (
     <section className="dark" id="prices">

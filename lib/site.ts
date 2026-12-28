@@ -23,21 +23,41 @@ export const navLinks = [
   { href: "/about/", label: "About" },
 ];
 
+// "price" shows under the service on the home page. Write a starting price
+// there when you have one, like "From ₦100,000 a month".
 export const services = [
   {
-    id: "ads",
-    title: "Meta and Google ads",
-    text: "We put your business in front of people on Facebook, Instagram and Google who are likely to buy from you.",
-    points: ["Campaign setup", "Ad words and pictures", "Weekly checks and changes"],
+    id: "meta-ads",
+    title: "Meta ads",
+    price: "Priced for your business",
+    text: "We plan, make and manage your ads on Facebook and Instagram. People who see them can message you on WhatsApp, book or order.",
+    points: [
+      "Campaign and audience setup",
+      "Ad words, pictures and videos",
+      "Weekly checks and changes",
+    ],
     proof: {
       text: "See the festival we advertised",
       href: "/work/kogi-colour-and-culture-fest/",
     },
-    message: "Hello Scalar, I want to talk about Meta or Google ads for my business.",
+    message: "Hello Scalar, I want to talk about Meta ads for my business.",
+  },
+  {
+    id: "google-ads",
+    title: "Google ads",
+    price: "Priced for your business",
+    text: "We put your business in front of people who are searching on Google for what you sell.",
+    points: [
+      "Search words and campaign setup",
+      "Ads written for each service",
+      "Weekly checks and changes",
+    ],
+    message: "Hello Scalar, I want to talk about Google ads for my business.",
   },
   {
     id: "websites",
     title: "Websites",
+    price: "Booking websites: ₦150,000 for our first two clients, then ₦300,000",
     text: "A fast website that works well on a phone and gives every visitor a clear next step: book, order or send you a message.",
     points: ["Business websites", "Booking websites", "WordPress or custom code"],
     proof: {
@@ -49,6 +69,7 @@ export const services = [
   {
     id: "automation",
     title: "AI and automation",
+    price: "Priced for the job",
     text: "An assistant answers common questions on your website, and routine admin gets done without you typing it twice.",
     points: ["Website assistants", "Bookings sent to Google Sheets", "Daily summary emails"],
     proof: {
@@ -60,6 +81,7 @@ export const services = [
   {
     id: "video",
     title: "AI video ads",
+    price: "Priced for the job",
     text: "Short animated videos that show your product or offer, made with AI tools, so you don't need a film crew.",
     points: ["Product videos", "Event promos", "Sizes for Reels and Status"],
     message: "Hello Scalar, I want to ask about an AI video ad.",
@@ -88,13 +110,35 @@ export const trackRecord = [
     title: "Trained in marketing and WordPress",
     text: "Advanced Diploma in Mastering Elite Digital Marketing for Consultants, and a certificate in Build WordPress Sites That Attract Free Traffic. Both from Alison.",
   },
+  {
+    year: "2020",
+    title: "Started in digital marketing",
+    text: "Zamil has worked in digital marketing ever since, on personal projects and for other people.",
+  },
+  {
+    year: "2018",
+    title: "Started as a blogger",
+    text: "Zamil ran a Nigerian entertainment blog before moving into marketing.",
+  },
 ];
 
 export const tools = [
-  { job: "Ads", names: "Meta Ads and Google Ads" },
+  { job: "Ads", names: "Meta (Facebook and Instagram) and Google" },
   { job: "Websites", names: "WordPress and Next.js" },
   { job: "Automation", names: "Google Gemini, Make, Supabase and Google Sheets" },
   { job: "Video", names: "AI animation" },
+];
+
+// Shown under the first screen.
+export const platforms = [
+  "Facebook",
+  "Instagram",
+  "Google",
+  "WhatsApp",
+  "WordPress",
+  "Next.js",
+  "Google Gemini",
+  "Make",
 ];
 
 export const steps = [
@@ -117,6 +161,16 @@ export const steps = [
 ];
 
 export const questions = [
+  {
+    question: "How much does it cost?",
+    answer:
+      "The Booking Website is ₦150,000 for our first two clients, then ₦300,000. Ads, automation, video and other websites depend on the job. You get the price in writing before any work starts.",
+  },
+  {
+    question: "How long does a website take?",
+    answer:
+      "A Booking Website is ready 2 weeks after you send your words and photos. For anything bigger, the date is in your written plan.",
+  },
   {
     question: "What kinds of business do you work with?",
     answer:

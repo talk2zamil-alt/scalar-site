@@ -11,8 +11,10 @@ export default function Hero() {
         <h1>We build your website, then bring customers to it.</h1>
         <div className="hero-row">
           <p className="lead">
-            Meta and Google ads, websites and automation for businesses across
-            Nigeria. Booking websites start from ₦150,000.
+            We run Meta and Google ads and build websites for shops, clinics,
+            restaurants, schools, property and event brands across Nigeria.
+            Our first two booking websites cost ₦150,000 each, and are ready
+            2 weeks after you send your words and photos.
           </p>
           <div className="buttons">
             <WhatsAppLink>Get a price on WhatsApp</WhatsAppLink>
@@ -21,6 +23,11 @@ export default function Hero() {
             </Link>
           </div>
         </div>
+        <ul className="ticks">
+          <li>Price in writing first</li>
+          <li>Your ad account stays yours</li>
+          <li>Ads checked every week</li>
+        </ul>
       </section>
 
       <section className="green">
@@ -59,7 +66,7 @@ export default function Hero() {
                 className="want"
                 message="Hello Scalar, I want a website like Spice Route Kitchen."
               >
-                I want a site like this
+                Ask for one like this
               </WhatsAppLink>
             </div>
           </div>

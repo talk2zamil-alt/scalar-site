@@ -37,6 +37,8 @@ const aboutScalar = {
   logo: `${siteUrl}/apple-icon.png`,
   description,
   email,
+  foundingDate: "2026",
+  founder: { "@type": "Person", name: "Muhammed-Muzamil Abdulrahman" },
   areaServed: { "@type": "Country", name: "Nigeria" },
   sameAs: [instagram],
 };

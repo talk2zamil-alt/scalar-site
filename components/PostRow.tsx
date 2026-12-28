@@ -3,14 +3,16 @@ import Link from "next/link";
 import WhatsAppLink from "@/components/WhatsAppLink";
 import { formatDate, type Post } from "@/lib/posts";
 
+type Props = { post: Post; heading?: "h2" | "h3" };
+
 // One post in a list. A post without a picture still looks finished.
-export default function PostRow({ post }: { post: Post }) {
+export default function PostRow({ post, heading: Heading = "h2" }: Props) {
   return (
     <article className={post.picture ? "post-row with-picture" : "post-row"}>
       <div>
-        <h2>
+        <Heading>
           <Link href={`/work/${post.slug}/`}>{post.title}</Link>
-        </h2>
+        </Heading>
         <p className="post-info">
           {post.label}, <time dateTime={post.date}>{formatDate(post.date)}</time>
         </p>
@@ -21,7 +23,7 @@ export default function PostRow({ post }: { post: Post }) {
             className="want"
             message={`Hello Scalar, I saw ${post.title} and I want something like it.`}
           >
-            I want something like this
+            Ask for one like this
           </WhatsAppLink>
         </div>
       </div>

@@ -8,14 +8,38 @@ export default function Footer() {
   return (
     <footer className="green footer">
       <div className="wide">
-        <h2>Tell us what you sell. We will show you how to sell more of it.</h2>
-        <div className="buttons">
-          <WhatsAppLink className="button button-white">
-            Chat on WhatsApp
-          </WhatsAppLink>
-          <a className="button button-line-white" href={`mailto:${email}`}>
-            {email}
-          </a>
+        <div className="contact">
+          <div>
+            <h2>
+              Tell us what you sell. We will show you how to sell more of it.
+            </h2>
+            <p className="lead">
+              Send a message and you get a written plan and price before you
+              pay anything.
+            </p>
+            <div className="buttons">
+              <WhatsAppLink className="button button-white">
+                Get a price on WhatsApp
+              </WhatsAppLink>
+              <a className="button button-line-white" href={`mailto:${email}`}>
+                Send an email
+              </a>
+            </div>
+          </div>
+          <dl className="contact-card">
+            <div>
+              <dt>Put in your message</dt>
+              <dd>What you sell, where you are and what you want more of</dd>
+            </div>
+            <div>
+              <dt>Email</dt>
+              <dd>{email}</dd>
+            </div>
+            <div>
+              <dt>Where we work</dt>
+              <dd>Across Nigeria</dd>
+            </div>
+          </dl>
         </div>
         <div className="footer-row">
           <Logo />

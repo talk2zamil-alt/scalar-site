@@ -3,7 +3,7 @@ import { questions } from "@/lib/site";
 export default function Questions() {
   return (
     <section className="wide section questions" id="questions">
-      <h2>Questions people ask</h2>
+      <h2>Good to know before you start</h2>
       <div>
         {questions.map((item) => (
           <details key={item.question}>

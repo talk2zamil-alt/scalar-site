@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Founder from "@/components/Founder";
 import TrackRecord from "@/components/TrackRecord";
 import { tools } from "@/lib/site";
 
@@ -12,13 +13,10 @@ export const metadata: Metadata = {
 export default function AboutPage() {
   return (
     <>
-      <section className="wide section page-top">
-        <h1>You work directly with Zamil</h1>
-        <p className="lead">
-          Zamil founded Scalar and does the work: Meta and Google ads,
-          websites, automation and AI video. The person who answers your
-          message is the person who builds what you pay for.
-        </p>
+      <Founder heading="h1" />
+
+      <section className="wide section">
+        <h2>The experience behind Scalar</h2>
         <TrackRecord />
       </section>
 
