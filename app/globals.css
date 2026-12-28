@@ -173,7 +173,7 @@ details[open] summary::after { content: "\2212"; }
 
 /* The WhatsApp button that stays on screen */
 .floating {
-  position: fixed; right: 20px; bottom: 20px; z-index: 25;
+  position: fixed; right: 20px; bottom: 92px; z-index: 25;
   display: inline-flex; align-items: center; gap: 10px;
   min-height: 56px; padding: 0 22px; border-radius: 28px;
   background: #25d366; color: #06210f; font-weight: 700; text-decoration: none;
@@ -306,7 +306,7 @@ details[open] summary::after { content: "\2212"; }
   .footer nav a { display: flex; align-items: center; min-height: 46px; padding: 0; text-decoration: none; }
 
   .floating span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
-  .floating { right: 16px; bottom: 16px; width: 58px; height: 58px; padding: 0; justify-content: center; border-radius: 50%; }
+  .floating { right: 16px; bottom: 92px; width: 58px; height: 58px; padding: 0; justify-content: center; border-radius: 50%; }
   .floating svg { width: 30px; height: 30px; }
 }
 
