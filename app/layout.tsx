@@ -1,8 +1,10 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Schibsted_Grotesk } from "next/font/google";
 import Footer from "@/components/Footer";
 import Header from "@/components/Header";
 import WhatsAppLink from "@/components/WhatsAppLink";
+import { shareDetails, sharePicture } from "@/lib/share";
+import { email, instagram, siteUrl } from "@/lib/site";
 import "./globals.css";
 
 const font = Schibsted_Grotesk({
@@ -10,12 +12,33 @@ const font = Schibsted_Grotesk({
   subsets: ["latin", "latin-ext"],
 });
 
+const description =
+  "Scalar runs Meta and Google ads, builds websites and sets up AI tools for businesses across Nigeria.";
+
 export const metadata: Metadata = {
-  title: "Scalar | Ads, websites and automation in Nigeria",
-  description:
-    "Scalar runs Meta and Google ads, builds websites and sets up AI tools for businesses across Nigeria.",
-  // Hidden from Google while this is a test. Remove this line at launch.
-  robots: { index: false, follow: false },
+  metadataBase: new URL(siteUrl),
+  title: {
+    default: "Scalar | Digital marketing and web design agency in Nigeria",
+    template: "%s | Scalar",
+  },
+  description,
+  openGraph: { ...shareDetails, images: [sharePicture] },
+  twitter: { card: "summary_large_image" },
+};
+
+export const viewport: Viewport = { themeColor: "#ffffff" };
+
+// Tells Google who Scalar is.
+const aboutScalar = {
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  name: "Scalar",
+  url: siteUrl,
+  logo: `${siteUrl}/apple-icon.png`,
+  description,
+  email,
+  areaServed: { "@type": "Country", name: "Nigeria" },
+  sameAs: [instagram],
 };
 
 export default function RootLayout({
@@ -26,6 +49,10 @@ export default function RootLayout({
   return (
     <html lang="en-NG" className={font.variable}>
       <body>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(aboutScalar) }}
+        />
         <a className="skip" href="#main">
           Skip to content
         </a>

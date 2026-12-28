@@ -1,13 +1,15 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import Price from "@/components/Price";
 import Questions from "@/components/Questions";
 import WhatsAppLink from "@/components/WhatsAppLink";
 import { services } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Services and prices | Scalar",
+  title: "Services and prices",
   description:
     "Meta and Google ads, websites, AI and automation, and AI video ads for businesses across Nigeria.",
+  alternates: { canonical: "/services/" },
 };
 
 export default function ServicesPage() {
@@ -28,6 +30,11 @@ export default function ServicesPage() {
                 <WhatsAppLink className="ask" message={service.message}>
                   Ask about this
                 </WhatsAppLink>
+                {service.proof && (
+                  <Link className="proof" href={service.proof.href}>
+                    {service.proof.text}
+                  </Link>
+                )}
               </div>
               <ul className="points">
                 {service.points.map((point) => (

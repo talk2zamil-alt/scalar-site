@@ -1,9 +1,14 @@
+import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import Hero from "@/components/Hero";
 import Price from "@/components/Price";
 import Questions from "@/components/Questions";
+import TrackRecord from "@/components/TrackRecord";
 import { formatDate, getPosts } from "@/lib/posts";
 import { services, steps } from "@/lib/site";
+
+export const metadata: Metadata = { alternates: { canonical: "/" } };
 
 export default function Home() {
   const latestPosts = getPosts().slice(0, 4);
@@ -24,6 +29,26 @@ export default function Home() {
             </li>
           ))}
         </ul>
+      </section>
+
+      <section className="wide section">
+        <h2>The experience behind Scalar</h2>
+        <figure className="event-picture">
+          <Image
+            src="/work/kogi-fest-crowd.jpg"
+            width={1280}
+            height={800}
+            alt="A smiling crowd covered in coloured powder at night"
+          />
+          <figcaption>
+            Kogi Colour and Culture Fest 2025, the event Zamil owns and
+            advertised
+          </figcaption>
+        </figure>
+        <TrackRecord />
+        <Link className="button button-line" href="/about/">
+          Meet Zamil
+        </Link>
       </section>
 
       <Price />

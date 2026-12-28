@@ -6,6 +6,9 @@
 const whatsappNumber =
   process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || "2340000000000";
 
+// The address of the live website. Used for Google and for shared links.
+export const siteUrl = "https://scalar.ng";
+
 export const email = "scalarng@gmail.com";
 export const instagram = "https://www.instagram.com/scalar_ng/";
 
@@ -26,6 +29,10 @@ export const services = [
     title: "Meta and Google ads",
     text: "We put your business in front of people on Facebook, Instagram and Google who are likely to buy from you.",
     points: ["Campaign setup", "Ad words and pictures", "Weekly checks and changes"],
+    proof: {
+      text: "See the festival we advertised",
+      href: "/work/kogi-colour-and-culture-fest/",
+    },
     message: "Hello Scalar, I want to talk about Meta or Google ads for my business.",
   },
   {
@@ -33,6 +40,10 @@ export const services = [
     title: "Websites",
     text: "A fast website that works well on a phone and gives every visitor a clear next step: book, order or send you a message.",
     points: ["Business websites", "Booking websites", "WordPress or custom code"],
+    proof: {
+      text: "See a booking website we built",
+      href: "/work/spice-route-kitchen/",
+    },
     message: "Hello Scalar, I want a website for my business.",
   },
   {
@@ -40,6 +51,10 @@ export const services = [
     title: "AI and automation",
     text: "An assistant answers common questions on your website, and routine admin gets done without you typing it twice.",
     points: ["Website assistants", "Bookings sent to Google Sheets", "Daily summary emails"],
+    proof: {
+      text: "See our booking assistant",
+      href: "/work/spice-route-kitchen/",
+    },
     message: "Hello Scalar, I want to ask about AI and automation for my business.",
   },
   {
@@ -49,6 +64,37 @@ export const services = [
     points: ["Product videos", "Event promos", "Sizes for Reels and Status"],
     message: "Hello Scalar, I want to ask about an AI video ad.",
   },
+];
+
+// Shown on the home page and the About page, newest first.
+// Add a client or a result here when you have one. Only write what you can prove.
+export const trackRecord = [
+  {
+    year: "2026",
+    title: "Spice Route Kitchen",
+    text: "Our demo booking website with an AI assistant. It scored 95 out of 100 for speed and 100 for accessibility in Google's Lighthouse test for phones.",
+    href: "/work/spice-route-kitchen/",
+    linkText: "See how it works",
+  },
+  {
+    year: "2024",
+    title: "Kogi Colour and Culture Fest",
+    text: "Zamil's own event brand in Kogi State, with a second edition in 2025. Zamil planned and ran its ads on Facebook and Instagram.",
+    href: "/work/kogi-colour-and-culture-fest/",
+    linkText: "Read about the festival",
+  },
+  {
+    year: "2023",
+    title: "Trained in marketing and WordPress",
+    text: "Advanced Diploma in Mastering Elite Digital Marketing for Consultants, and a certificate in Build WordPress Sites That Attract Free Traffic. Both from Alison.",
+  },
+];
+
+export const tools = [
+  { job: "Ads", names: "Meta Ads and Google Ads" },
+  { job: "Websites", names: "WordPress and Next.js" },
+  { job: "Automation", names: "Google Gemini, Make, Supabase and Google Sheets" },
+  { job: "Video", names: "AI animation" },
 ];
 
 export const steps = [

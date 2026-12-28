@@ -3,6 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { formatDate, getPosts } from "@/lib/posts";
+import { shareDetails, sharePicture } from "@/lib/share";
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -19,7 +20,15 @@ async function findPost(params: Props["params"]) {
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const post = await findPost(params);
-  return { title: `${post?.title} | Scalar`, description: post?.summary };
+  if (!post) return {};
+
+  return {
+    title: post.title,
+    description: post.summary,
+    alternates: { canonical: `/work/${post.slug}/` },
+    // When the post is shared, show its own picture if it has one.
+    openGraph: { ...shareDetails, images: [post.picture ?? sharePicture] },
+  };
 }
 
 export default async function PostPage({ params }: Props) {

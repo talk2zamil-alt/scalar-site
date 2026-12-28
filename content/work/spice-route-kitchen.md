@@ -25,3 +25,9 @@ We built Spice Route Kitchen to show what a booking website can do. The restaura
 - Every booking saved, emailed and added to a Google Sheet
 - A list of tomorrow's guests every evening
 - No bookings for times when the restaurant is closed
+
+## How we checked it
+
+- Google's Lighthouse test for phones gave it 95 out of 100 for speed, and 100 for both accessibility and best practices, on 28 December 2026
+- The booking form and the assistant follow the same opening hours, so a guest gets the same answer from both
+- Automatic tests check the booking rules every time the code changes

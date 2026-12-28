@@ -1,37 +1,48 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import TrackRecord from "@/components/TrackRecord";
+import { tools } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "About | Scalar",
-  description: "Who is behind Scalar and how we work.",
+  title: "About Zamil",
+  description:
+    "Zamil founded Scalar and does the work: Meta and Google ads, websites, automation and AI video for Nigerian businesses.",
+  alternates: { canonical: "/about/" },
 };
 
 export default function AboutPage() {
   return (
-    <section className="wide section page-top about">
-      <h1>You work directly with Zamil</h1>
-      <div className="about-text">
+    <>
+      <section className="wide section page-top">
+        <h1>You work directly with Zamil</h1>
         <p className="lead">
           Zamil founded Scalar and does the work: Meta and Google ads,
-          websites, automation and AI video.
+          websites, automation and AI video. The person who answers your
+          message is the person who builds what you pay for.
         </p>
-        <p>
-          Zamil holds two Alison qualifications: an Advanced Diploma in
-          Mastering Elite Digital Marketing for Consultants (2023) and a
-          certificate in Build WordPress Sites That Attract Free Traffic
-          (2023). Zamil also owns{" "}
-          <Link href="/work/kogi-colour-and-culture-fest/">
-            Kogi Colour and Culture Fest
-          </Link>
-          , an event brand in Kogi State.
-        </p>
-        <h2>What you can expect</h2>
-        <ul className="points">
-          <li>A written price before any work starts</li>
-          <li>Plain answers about what is working and what is not</li>
-          <li>A website and an ad account that belong to you</li>
-        </ul>
-      </div>
-    </section>
+        <TrackRecord />
+      </section>
+
+      <section className="wide section about">
+        <div>
+          <h2>What you can expect</h2>
+          <ul className="points">
+            <li>A written price before any work starts</li>
+            <li>Plain answers about what is working and what is not</li>
+            <li>A website and an ad account that belong to you</li>
+          </ul>
+        </div>
+        <div>
+          <h2>What Zamil works with</h2>
+          <dl className="tools">
+            {tools.map((tool) => (
+              <div key={tool.job}>
+                <dt>{tool.job}</dt>
+                <dd>{tool.names}</dd>
+              </div>
+            ))}
+          </dl>
+        </div>
+      </section>
+    </>
   );
 }

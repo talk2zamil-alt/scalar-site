@@ -1,13 +1,15 @@
 ---
 title: "Kogi Colour and Culture Fest"
-date: 2026-12-27
+date: 2025-11-22
 label: "Our own event"
 summary: "A festival in Kogi State owned by our founder, who also ran its Meta ads."
-link: "https://kccf.ng"
-linkText: "Visit the festival website"
+picture: "/work/kogi-fest-crowd.jpg"
+pictureText: "A smiling crowd covered in coloured powder at the 2025 Kogi Colour and Culture Fest"
+link: "https://www.instagram.com/kogicolor_fest"
+linkText: "See the festival on Instagram"
 ---
 
-Kogi Colour and Culture Fest started in 2024. It is our founder's own event brand, not a client's.
+Kogi Colour and Culture Fest started in 2024, and its second edition was held in Lokoja on 22 November 2025. It is our founder's own event brand, not a client's.
 
 ## What we did
 

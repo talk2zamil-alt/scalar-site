@@ -3,8 +3,9 @@ import PostRow from "@/components/PostRow";
 import { getPosts } from "@/lib/posts";
 
 export const metadata: Metadata = {
-  title: "Our work | Scalar",
-  description: "Websites, ads and other work by Scalar.",
+  title: "Our work",
+  description: "Websites, ads and other work by Scalar, a digital marketing agency in Nigeria.",
+  alternates: { canonical: "/work/" },
 };
 
 export default function WorkPage() {
