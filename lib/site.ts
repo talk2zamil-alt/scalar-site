@@ -1,3 +1,5 @@
+import { servicePrice } from "@/lib/prices";
+
 // Everything you are likely to change lives in this file.
 
 // Your real WhatsApp number does NOT go here, because GitHub is public.
@@ -23,29 +25,22 @@ export const navLinks = [
   { href: "/about/", label: "About" },
 ];
 
-// "price" shows under the service on the home page. Write a starting price
-// there when you have one, like "From ₦100,000 a month".
+// The prices are in lib/prices.ts.
 export const services = [
   {
     id: "meta-ads",
     title: "Meta ads",
-    price: "Priced for your business",
     text: "We plan, make and manage your ads on Facebook and Instagram. People who see them can message you on WhatsApp, book or order.",
     points: [
       "Campaign and audience setup",
       "Ad words, pictures and videos",
       "Weekly checks and changes",
     ],
-    proof: {
-      text: "See the festival we advertised",
-      href: "/work/kogi-colour-and-culture-fest/",
-    },
     message: "Hello Scalar, I want to talk about Meta ads for my business.",
   },
   {
     id: "google-ads",
     title: "Google ads",
-    price: "Priced for your business",
     text: "We put your business in front of people who are searching on Google for what you sell.",
     points: [
       "Search words and campaign setup",
@@ -57,53 +52,59 @@ export const services = [
   {
     id: "websites",
     title: "Websites",
-    price: "Booking websites: ₦150,000 for our first two clients, then ₦300,000",
-    text: "A fast website that works well on a phone and gives every visitor a clear next step: book, order or send you a message.",
-    points: ["Business websites", "Booking websites", "WordPress or custom code"],
+    text: "A fast website that works well on a phone and gives every visitor a clear next step: book, order or send you a message. Built with WordPress or custom code.",
+    points: ["Landing pages", "Business websites", "Booking websites", "Online stores"],
     proof: {
-      text: "See a booking website we built",
+      text: "See our demo booking website",
       href: "/work/spice-route-kitchen/",
     },
     message: "Hello Scalar, I want a website for my business.",
   },
   {
+    id: "google-profile",
+    title: "Google Business Profile",
+    text: "We set up your business on Google Search and Maps, so people nearby can find you, call you and get directions.",
+    points: [
+      "Opening hours, photos and contacts",
+      "Your services and a short description",
+      "Help with Google's verification",
+    ],
+    message: "Hello Scalar, I want my business set up on Google.",
+  },
+  {
     id: "automation",
     title: "AI and automation",
-    price: "Priced for the job",
     text: "An assistant answers common questions on your website, and routine admin gets done without you typing it twice.",
     points: ["Website assistants", "Bookings sent to Google Sheets", "Daily summary emails"],
     proof: {
-      text: "See our booking assistant",
+      text: "See the assistant in our demo",
       href: "/work/spice-route-kitchen/",
     },
     message: "Hello Scalar, I want to ask about AI and automation for my business.",
   },
   {
     id: "video",
-    title: "AI video ads",
-    price: "Priced for the job",
-    text: "Short animated videos that show your product or offer, made with AI tools, so you don't need a film crew.",
-    points: ["Product videos", "Event promos", "Sizes for Reels and Status"],
-    message: "Hello Scalar, I want to ask about an AI video ad.",
+    title: "AI animation",
+    text: "Short animated videos for your product, offer or event, made with AI tools, so you don't need a film crew.",
+    points: ["Script and captions", "Voice-over or music", "Sizes for Reels and WhatsApp Status"],
+    message: "Hello Scalar, I want to ask about an AI animation for my business.",
   },
 ];
 
-// Shown on the home page and the About page, newest first.
-// Add a client or a result here when you have one. Only write what you can prove.
-export const trackRecord = [
+// The founder's story on the About page, newest first.
+// Only write what you can prove.
+export const founderStory = [
   {
     year: "2026",
-    title: "Spice Route Kitchen",
-    text: "Our demo booking website with an AI assistant. It scored 95 out of 100 for speed and 100 for accessibility in Google's Lighthouse test for phones.",
-    href: "/work/spice-route-kitchen/",
-    linkText: "See how it works",
+    title: "Founded Scalar",
+    text: "One agency for the website, the ads and the tools that connect them.",
   },
   {
     year: "2024",
-    title: "Kogi Colour and Culture Fest",
-    text: "Zamil's own event brand in Kogi State, with a second edition in 2025. Zamil planned and ran its ads on Facebook and Instagram.",
-    href: "/work/kogi-colour-and-culture-fest/",
-    linkText: "Read about the festival",
+    title: "Started an event brand",
+    text: "Zamil owns Kogi Colour and Culture Fest in Kogi State, which held its second edition in 2025, and ran its Facebook and Instagram ads.",
+    href: "https://www.instagram.com/kogicolor_fest",
+    linkText: "See the event on Instagram",
   },
   {
     year: "2023",
@@ -113,12 +114,32 @@ export const trackRecord = [
   {
     year: "2020",
     title: "Started in digital marketing",
-    text: "Zamil has worked in digital marketing ever since, on personal projects and for other people.",
+    text: "Zamil has worked on personal projects and for other people, whose names stay private.",
   },
   {
     year: "2018",
     title: "Started as a blogger",
     text: "Zamil ran a Nigerian entertainment blog before moving into marketing.",
+  },
+];
+
+// What Scalar stands for. Shown on the About page.
+export const promises = [
+  {
+    title: "The price comes first",
+    text: "You get the plan and the price in writing before you pay anything.",
+  },
+  {
+    title: "What we set up is yours",
+    text: "Your web address and your ad account are in your name, and they stay with you.",
+  },
+  {
+    title: "You pay for ads directly",
+    text: "Your ad budget goes straight to Meta or Google. Our fee is separate.",
+  },
+  {
+    title: "You hear the truth",
+    text: "We check ads every week and tell you what is working and what is not.",
   },
 ];
 
@@ -164,12 +185,12 @@ export const questions = [
   {
     question: "How much does it cost?",
     answer:
-      "The Booking Website is ₦150,000 for our first two clients, then ₦300,000. Ads, automation, video and other websites depend on the job. You get the price in writing before any work starts.",
+      `Websites cost ${servicePrice("websites").toLowerCase()} and AI animations ${servicePrice("video").toLowerCase()}. The price list on the Services page shows each one. Ads and automation depend on the job. You get the exact price in writing before any work starts.`,
   },
   {
     question: "How long does a website take?",
     answer:
-      "A Booking Website is ready 2 weeks after you send your words and photos. For anything bigger, the date is in your written plan.",
+      "A booking website is ready 2 weeks after you send your words and photos. For anything bigger, the date is in your written plan.",
   },
   {
     question: "What kinds of business do you work with?",
@@ -196,13 +217,4 @@ export const questions = [
     answer:
       "You do. Your web address and your ad account are set up in your name, so they stay with you if we stop working together.",
   },
-];
-
-export const bookingWebsite = [
-  "Your services or menu, photos and opening hours",
-  "A booking form that works on every phone",
-  "An email and a Google Sheet row for each booking",
-  "A list of tomorrow's bookings every evening",
-  "Ready 2 weeks after you send your words and photos",
-  "One round of changes before you go live",
 ];

@@ -4,7 +4,7 @@ import { getPosts } from "@/lib/posts";
 
 export const metadata: Metadata = {
   title: "Our work",
-  description: "Websites, ads and other work by Scalar, a digital marketing agency in Nigeria.",
+  description: "Open and test Spice Route Kitchen, the demo booking website by Scalar, a digital marketing agency in Nigeria.",
   alternates: { canonical: "/work/" },
 };
 
@@ -13,7 +13,8 @@ export default function WorkPage() {
     <section className="wide section page-top">
       <h1>Our work</h1>
       <p className="lead">
-        Each post says whether it is a client&apos;s job, a demo or our own.
+        Start with our demo. Open it, test it and picture it with your own
+        business in it.
       </p>
       <div className="post-list">
         {getPosts().map((post) => (

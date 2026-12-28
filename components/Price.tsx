@@ -1,40 +1,59 @@
 import WhatsAppLink from "@/components/WhatsAppLink";
-import { bookingWebsite } from "@/lib/site";
+import { prices, priceText } from "@/lib/prices";
 
-// The Booking Website offer. Shown on the Services page.
+const groups = [
+  {
+    title: "Websites",
+    service: "websites",
+    note: "You pay half at the start and half when it is ready. Hosting, your web address and later changes are not in these prices. Their costs are written in your plan before you pay anything.",
+  },
+  {
+    title: "Google Business Profile",
+    service: "google-profile",
+    note: "This is a one-time setup.",
+  },
+  {
+    title: "AI animation",
+    service: "video",
+    note: "Each animation includes one idea, the script, a voice-over or music, captions, sizes for Reels and WhatsApp Status, and one round of changes. Money for ads is separate.",
+  },
+];
+
+// The price list on the Services page. Change the prices in lib/prices.ts.
 export default function Price() {
   return (
     <section className="dark" id="prices">
-      <div className="wide section price-grid">
-        <div>
-          <h2>The Booking Website</h2>
-          <p className="price">₦150,000</p>
-          <p>
-            For our first two clients. After that it is ₦300,000. You pay half
-            at the start and half when it is ready.
-          </p>
-          <p>
-            Hosting, small text changes and help cost ₦20,000 a month. Your web
-            address is paid separately, once a year.
-          </p>
-          <WhatsAppLink
-            className="button button-white"
-            message="Hello Scalar, I want to ask about the Booking Website."
-          >
-            Ask for this website
-          </WhatsAppLink>
-        </div>
-        <div>
-          <ul className="included">
-            {bookingWebsite.map((item) => (
-              <li key={item}>{item}</li>
-            ))}
-          </ul>
-          <p>
-            For ads, automation, video or a different website, the price
-            depends on the job. You get it in writing before any work starts.
-          </p>
-        </div>
+      <div className="wide section">
+        <h2>Prices</h2>
+        <p className="lead">
+          You get the exact price in writing before any work starts. Ads and
+          automation are priced for your business.
+        </p>
+        {groups.map((group) => (
+          <div className="price-group" key={group.title}>
+            <div>
+              <h3>{group.title}</h3>
+              <p>{group.note}</p>
+            </div>
+            <ul>
+              {prices
+                .filter((price) => price.service === group.service)
+                .map((price) => (
+                  <li key={price.name}>
+                    <h4>{price.name}</h4>
+                    <strong>{priceText(price)}</strong>
+                    <p>{price.text}</p>
+                    <WhatsAppLink
+                      className="ask"
+                      message={`Hello Scalar, I want to ask about this: ${price.name}.`}
+                    >
+                      Ask about this
+                    </WhatsAppLink>
+                  </li>
+                ))}
+            </ul>
+          </div>
+        ))}
       </div>
     </section>
   );

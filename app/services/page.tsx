@@ -8,7 +8,7 @@ import { services } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Services and prices",
   description:
-    "Meta ads, Google ads, websites, AI and automation, and AI video ads for businesses across Nigeria.",
+    "Meta ads, Google ads, websites, Google Business Profile, AI and AI animation, with prices, for businesses across Nigeria.",
   alternates: { canonical: "/services/" },
 };
 

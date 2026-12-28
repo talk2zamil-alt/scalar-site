@@ -1,22 +1,34 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
-import Founder from "@/components/Founder";
 import Hero from "@/components/Hero";
-import PostRow from "@/components/PostRow";
 import Questions from "@/components/Questions";
+import Steps from "@/components/Steps";
 import WhatsAppLink from "@/components/WhatsAppLink";
-import { getPosts, type Post } from "@/lib/posts";
-import { platforms, services, steps } from "@/lib/site";
+import { servicePrice } from "@/lib/prices";
+import { platforms, services } from "@/lib/site";
 
 export const metadata: Metadata = { alternates: { canonical: "/" } };
 
-export default function Home() {
-  // The demo is already the big picture at the top, so it comes last here.
-  const isDemo = (post: Post) => post.slug === "spice-route-kitchen";
-  const posts = getPosts();
-  const demo = posts.filter(isDemo);
-  const others = posts.filter((post) => !isDemo(post));
+const demoParts = [
+  {
+    title: "Pick from the menu",
+    text: "Dishes and prices in naira, sorted by dinner, brunch and drinks.",
+    picture: "/work/screen-menu.jpg",
+  },
+  {
+    title: "Ask the assistant",
+    text: "It suggests dishes for your budget and gets a booking ready.",
+    picture: "/work/screen-chat.jpg",
+  },
+  {
+    title: "Book a table",
+    text: "Each booking goes to an email and a Google Sheet.",
+    picture: "/work/screen-book.jpg",
+  },
+];
 
+export default function Home() {
   return (
     <>
       <Hero />
@@ -30,19 +42,23 @@ export default function Home() {
         </ul>
       </section>
 
-      <section className="wide section home-work">
-        <h2>Work you can open and check</h2>
+      <section className="wide section">
+        <h2>Test the demo like a customer</h2>
         <p className="lead">
-          A festival our founder owns and advertised, and a demo website you
-          can test yourself.
+          Spice Route Kitchen is not a real restaurant. We built it so you can
+          try everything before you order a website.
         </p>
-        <div className="post-list">
-          {[...others, ...demo].slice(0, 3).map((post) => (
-            <PostRow key={post.slug} post={post} heading="h3" />
+        <ul className="demo">
+          {demoParts.map((part) => (
+            <li key={part.title}>
+              <Image src={part.picture} width={900} height={720} alt="" />
+              <h3>{part.title}</h3>
+              <p>{part.text}</p>
+            </li>
           ))}
-        </div>
-        <Link className="button button-line" href="/work/">
-          See all work
+        </ul>
+        <Link className="button button-line" href="/work/spice-route-kitchen/">
+          See how we built it
         </Link>
       </section>
 
@@ -60,7 +76,7 @@ export default function Home() {
                   <Link href={`/services/#${service.id}`}>{service.title}</Link>
                 </h3>
                 <div>
-                  <strong>{service.price}</strong>
+                  <strong>{servicePrice(service.id)}</strong>
                   <p>{service.text}</p>
                 </div>
                 <WhatsAppLink
@@ -75,21 +91,27 @@ export default function Home() {
         </section>
       </div>
 
-      <Founder heading="h2" />
+      <section className="wide section agency">
+        <div>
+          <h2>One agency for the website and the ads</h2>
+        </div>
+        <div>
+          <p className="lead">
+            Most businesses hire one company for the website and another for
+            the marketing, then stand between the two. Scalar takes
+            responsibility for both.
+          </p>
+          <p>
+            We agree on the price in writing, build it properly, then say
+            plainly what is working and what is not.
+          </p>
+          <Link className="button button-line" href="/about/">
+            About Scalar
+          </Link>
+        </div>
+      </section>
 
-      <div className="soft">
-        <section className="wide section">
-          <h2>How we work with you</h2>
-          <ol className="ruled four steps">
-            {steps.map((step) => (
-              <li key={step.title}>
-                <h3>{step.title}</h3>
-                <p>{step.text}</p>
-              </li>
-            ))}
-          </ol>
-        </section>
-      </div>
+      <Steps />
 
       <Questions />
     </>

@@ -1,16 +1,19 @@
-import Link from "next/link";
-import { trackRecord } from "@/lib/site";
+import { founderStory } from "@/lib/site";
 
 export default function TrackRecord() {
   return (
     <ul className="record">
-      {trackRecord.map((item) => (
+      {founderStory.map((item) => (
         <li key={item.title}>
           <strong>{item.year}</strong>
           <h3>{item.title}</h3>
           <div>
             <p>{item.text}</p>
-            {item.href && <Link href={item.href}>{item.linkText}</Link>}
+            {item.href && (
+              <a href={item.href} target="_blank" rel="noopener noreferrer">
+                {item.linkText}
+              </a>
+            )}
           </div>
         </li>
       ))}

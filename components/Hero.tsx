@@ -3,6 +3,7 @@ import Link from "next/link";
 import Browser from "@/components/Browser";
 import PhoneScreens from "@/components/PhoneScreens";
 import WhatsAppLink from "@/components/WhatsAppLink";
+import { servicePrice } from "@/lib/prices";
 
 export default function Hero() {
   return (
@@ -13,8 +14,7 @@ export default function Hero() {
           <p className="lead">
             We run Meta and Google ads and build websites for shops, clinics,
             restaurants, schools, property and event brands across Nigeria.
-            Our first two booking websites cost ₦150,000 each, and are ready
-            2 weeks after you send your words and photos.
+            Websites cost {servicePrice("websites").toLowerCase()}.
           </p>
           <div className="buttons">
             <WhatsAppLink>Get a price on WhatsApp</WhatsAppLink>
@@ -50,7 +50,7 @@ export default function Hero() {
           <div className="showcase-text">
             <h2>Spice Route Kitchen</h2>
             <p>
-              Our demo restaurant website. It takes bookings, answers questions
+              Our demo website for a restaurant that does not exist. It takes bookings, answers questions
               with an AI assistant and sends every booking to the owner&apos;s
               email and Google Sheet.
             </p>
