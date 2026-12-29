@@ -20,9 +20,9 @@ export default function Founder() {
           </p>
           <p>
             Zamil has been blogging since 2018 and working in digital marketing
-            since 2020. Zamil has also paid for ads as a business owner, so
-            Scalar is run the way an owner would want: a clear price, careful
-            work and honest reports.
+            since 2020, and now builds websites and the automation behind them.
+            Zamil also owns an event brand, so Scalar is run the way an owner
+            would want: a clear price, careful work and honest reports.
           </p>
         </div>
       </div>

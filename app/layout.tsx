@@ -13,12 +13,12 @@ const font = Schibsted_Grotesk({
 });
 
 const description =
-  "Scalar runs Meta and Google ads, builds websites and sets up AI tools for businesses across Nigeria.";
+  "Scalar builds websites and automation for businesses across Nigeria, so bookings, questions and records take less of your time.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "Scalar | Digital marketing and web design agency in Nigeria",
+    default: "Scalar | Websites and automation for businesses in Nigeria",
     template: "%s | Scalar",
   },
   description,

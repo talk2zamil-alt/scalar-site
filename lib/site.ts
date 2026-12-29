@@ -25,30 +25,9 @@ export const navLinks = [
   { href: "/about/", label: "About" },
 ];
 
-// The prices are in lib/prices.ts.
+// The prices are in lib/prices.ts. The dashboard uses each id, so keep them.
+// A service with "extra: true" gets one line on the home page.
 export const services = [
-  {
-    id: "meta-ads",
-    title: "Meta ads",
-    text: "We plan, make and manage your ads on Facebook and Instagram. People who see them can message you on WhatsApp, book or order.",
-    points: [
-      "Campaign and audience setup",
-      "Ad words, pictures and videos",
-      "Weekly checks and changes",
-    ],
-    message: "Hello Scalar, I want to talk about Meta ads for my business.",
-  },
-  {
-    id: "google-ads",
-    title: "Google ads",
-    text: "We put your business in front of people who are searching on Google for what you sell.",
-    points: [
-      "Search words and campaign setup",
-      "Ads written for each service",
-      "Weekly checks and changes",
-    ],
-    message: "Hello Scalar, I want to talk about Google ads for my business.",
-  },
   {
     id: "websites",
     title: "Websites",
@@ -59,6 +38,21 @@ export const services = [
       href: "/work/spice-route-kitchen/",
     },
     message: "Hello Scalar, I want a website for my business.",
+  },
+  {
+    id: "automation",
+    title: "AI and automation",
+    text: "Your website answers common questions, puts each booking in your email and a Google Sheet, and sends you a daily list. Nobody has to type anything twice.",
+    points: [
+      "An assistant that answers from your details",
+      "Each booking in your email and Google Sheet",
+      "A list of tomorrow's bookings every evening",
+    ],
+    proof: {
+      text: "See the assistant in our demo",
+      href: "/work/spice-route-kitchen/",
+    },
+    message: "Hello Scalar, I want to ask about AI and automation for my business.",
   },
   {
     id: "google-profile",
@@ -72,22 +66,35 @@ export const services = [
     message: "Hello Scalar, I want my business set up on Google.",
   },
   {
-    id: "automation",
-    title: "AI and automation",
-    text: "An assistant answers common questions on your website, and routine admin gets done without you typing it twice.",
-    points: ["Website assistants", "Bookings sent to Google Sheets", "Daily summary emails"],
-    proof: {
-      text: "See the assistant in our demo",
-      href: "/work/spice-route-kitchen/",
-    },
-    message: "Hello Scalar, I want to ask about AI and automation for my business.",
-  },
-  {
     id: "video",
     title: "AI animation",
     text: "Short animated videos for your product, offer or event, made with AI tools, so you don't need a film crew.",
     points: ["Script and captions", "Voice-over or music", "Sizes for Reels and WhatsApp Status"],
     message: "Hello Scalar, I want to ask about an AI animation for my business.",
+  },
+  {
+    id: "meta-ads",
+    title: "Meta ads",
+    text: "We plan, make and manage your ads on Facebook and Instagram. People who see them can message you on WhatsApp, book or order.",
+    points: [
+      "Campaign and audience setup",
+      "Ad words, pictures and videos",
+      "Weekly checks and changes",
+    ],
+    extra: true,
+    message: "Hello Scalar, I want to talk about Meta ads for my business.",
+  },
+  {
+    id: "google-ads",
+    title: "Google ads",
+    text: "We put your business in front of people who are searching on Google for what you sell.",
+    points: [
+      "Search words and campaign setup",
+      "Ads written for each service",
+      "Weekly checks and changes",
+    ],
+    extra: true,
+    message: "Hello Scalar, I want to talk about Google ads for my business.",
   },
 ];
 
@@ -97,7 +104,7 @@ export const founderStory = [
   {
     year: "2026",
     title: "Founded Scalar",
-    text: "One agency for the website, the ads and the tools that connect them.",
+    text: "One agency for the website and the automation behind it.",
   },
   {
     year: "2024",
@@ -134,38 +141,37 @@ export const promises = [
     text: "Your web address and your ad account are in your name, and they stay with you.",
   },
   {
-    title: "You pay for ads directly",
-    text: "Your ad budget goes straight to Meta or Google. Our fee is separate.",
+    title: "You test it first",
+    text: "You try everything on your own phone and ask for changes before it goes live.",
   },
   {
     title: "You hear the truth",
-    text: "We check ads every week and tell you what is working and what is not.",
+    text: "Once it is live, we tell you plainly what is working and what is not.",
   },
 ];
 
 export const tools = [
-  { job: "Ads", names: "Meta (Facebook and Instagram) and Google" },
   { job: "Websites", names: "WordPress and Next.js" },
   { job: "Automation", names: "Google Gemini, Make, Supabase and Google Sheets" },
   { job: "Video", names: "AI animation" },
+  { job: "Ads", names: "Meta (Facebook and Instagram) and Google" },
 ];
 
 // Shown under the first screen.
 export const platforms = [
-  "Facebook",
-  "Instagram",
-  "Google",
-  "WhatsApp",
   "WordPress",
   "Next.js",
+  "WhatsApp",
+  "Google Sheets",
   "Google Gemini",
   "Make",
+  "Supabase",
 ];
 
 export const steps = [
   {
     title: "You send a message",
-    text: "Tell us what you sell, where you are and what you want more of.",
+    text: "Tell us what you do, where you are and what takes too much of your time.",
   },
   {
     title: "We send a plan and a price",
@@ -185,7 +191,7 @@ export const questions = [
   {
     question: "How much does it cost?",
     answer:
-      `Websites cost ${servicePrice("websites").toLowerCase()} and AI animations ${servicePrice("video").toLowerCase()}. The price list on the Services page shows each one. Ads and automation depend on the job. You get the exact price in writing before any work starts.`,
+      `Websites cost ${servicePrice("websites").toLowerCase()} and AI animations ${servicePrice("video").toLowerCase()}. The price list on the Services page shows each one. Automation and ads depend on the job. You get the exact price in writing before any work starts.`,
   },
   {
     question: "How long does a website take?",
@@ -195,17 +201,22 @@ export const questions = [
   {
     question: "What kinds of business do you work with?",
     answer:
-      "Any Nigerian business that wants more customers: shops, salons, schools, clinics, food businesses, events, property and more. If we are not right for the job, we will say so.",
+      "Any Nigerian business that wants a better website or less admin: shops, salons, schools, clinics, food businesses, events, property and more. If we are not right for the job, we will say so.",
   },
   {
-    question: "Do I need a website before I run ads?",
+    question: "What can you automate?",
     answer:
-      "Not always. Some ads can send people straight to your WhatsApp. A website helps when customers want to see prices, photos or a booking form before they message you.",
+      "Work that follows the same steps every time: answering common questions, taking bookings, checking opening hours, emailing you, filling a Google Sheet and sending a daily list. Tell us what you do by hand today and we will say if it can be automated.",
   },
   {
-    question: "Does your fee include the money for ads?",
+    question: "Can the AI assistant get something wrong?",
     answer:
-      "No. You pay your ad budget directly to Meta or Google. Our fee is for planning, making and managing the ads.",
+      "Yes, any AI can make mistakes. We give it your own details to answer from, such as prices and opening hours, and customers check and send the booking form themselves.",
+  },
+  {
+    question: "Do you also run ads?",
+    answer:
+      "Yes, on Facebook, Instagram and Google, if you want more people to see your website. You pay the ad budget directly to Meta or Google, and our fee is separate.",
   },
   {
     question: "Can you promise me a number of sales?",

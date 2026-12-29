@@ -28,7 +28,30 @@ const demoParts = [
   },
 ];
 
+// What the demo really does for the owner. Checked in the demo's code.
+const ownerParts = [
+  {
+    title: "Questions get answered",
+    text: "The assistant replies about the menu, prices and opening hours, so the owner does not have to.",
+  },
+  {
+    title: "Bad bookings are stopped",
+    text: "Nobody can book a time when the restaurant is closed.",
+  },
+  {
+    title: "Records fill themselves",
+    text: "Each booking is saved, emailed to the owner and added to a Google Sheet.",
+  },
+  {
+    title: "Tomorrow is planned",
+    text: "Every evening, the owner gets a list of the next day's bookings by email.",
+  },
+];
+
 export default function Home() {
+  const mainServices = services.filter((service) => !service.extra);
+  const extraServices = services.filter((service) => service.extra);
+
   return (
     <>
       <Hero />
@@ -62,6 +85,30 @@ export default function Home() {
         </Link>
       </section>
 
+      <section className="dark">
+        <div className="wide section">
+          <h2>Then see what the owner gets</h2>
+          <p className="lead">
+            This is the automation behind the same demo. We can do the same for
+            appointments, orders and enquiries in your business.
+          </p>
+          <ul className="ruled four">
+            {ownerParts.map((part) => (
+              <li key={part.title}>
+                <h3>{part.title}</h3>
+                <p>{part.text}</p>
+              </li>
+            ))}
+          </ul>
+          <WhatsAppLink
+            className="button button-white"
+            message="Hello Scalar, I want to automate some work in my business."
+          >
+            Ask what we can automate
+          </WhatsAppLink>
+        </div>
+      </section>
+
       <div className="soft">
         <section className="wide section">
           <h2>What we do, and what it costs</h2>
@@ -70,7 +117,7 @@ export default function Home() {
             before any work starts.
           </p>
           <ul className="service-list">
-            {services.map((service) => (
+            {mainServices.map((service) => (
               <li key={service.id}>
                 <h3>
                   <Link href={`/services/#${service.id}`}>{service.title}</Link>
@@ -88,18 +135,28 @@ export default function Home() {
               </li>
             ))}
           </ul>
+          <p className="also">
+            We also run{" "}
+            {extraServices.map((service, index) => (
+              <span key={service.id}>
+                {index > 0 && " and "}
+                <Link href={`/services/#${service.id}`}>{service.title}</Link>
+              </span>
+            ))}{" "}
+            when you want more people to see your website.
+          </p>
         </section>
       </div>
 
       <section className="wide section agency">
         <div>
-          <h2>One agency for the website and the ads</h2>
+          <h2>One agency for the website and the work behind it</h2>
         </div>
         <div>
           <p className="lead">
-            Most businesses hire one company for the website and another for
-            the marketing, then stand between the two. Scalar takes
-            responsibility for both.
+            A website can look good and still leave you answering the same
+            questions and copying bookings by hand. Scalar builds the website
+            and the automation together.
           </p>
           <p>
             We agree on the price in writing, build it properly, then say

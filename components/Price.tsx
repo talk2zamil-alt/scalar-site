@@ -26,8 +26,8 @@ export default function Price() {
       <div className="wide section">
         <h2>Prices</h2>
         <p className="lead">
-          You get the exact price in writing before any work starts. Ads and
-          automation are priced for your business.
+          You get the exact price in writing before any work starts. Automation
+          and ads are priced for your business.
         </p>
         {groups.map((group) => (
           <div className="price-group" key={group.title}>

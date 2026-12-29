@@ -8,7 +8,7 @@ import { services } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Services and prices",
   description:
-    "Meta ads, Google ads, websites, Google Business Profile, AI and AI animation, with prices, for businesses across Nigeria.",
+    "Websites, AI and automation, Google Business Profile, AI animation and ads for businesses across Nigeria, with prices.",
   alternates: { canonical: "/services/" },
 };
 
@@ -18,8 +18,8 @@ export default function ServicesPage() {
       <section className="wide section page-top">
         <h1>Services</h1>
         <p className="lead">
-          Take one service, or let us handle everything from the first ad to
-          the final booking.
+          Take one service, or let us build your website and the automation
+          behind it together.
         </p>
         <ul className="service-list">
           {services.map((service) => (

@@ -196,6 +196,9 @@ details[open] summary::after { content: "\2212"; }
 .about-top p { margin-bottom: 0; }
 .agency .lead { margin-bottom: 1em; }
 .agency .button { margin-top: 12px; }
+.also { max-width: none; margin: 0; padding-top: 24px; border-top: 3px solid var(--ink); font-size: 1.15rem; }
+.also a { font-weight: 700; }
+.dark .ruled + .button { margin-bottom: 40px; }
 .dark .ruled li { border-color: var(--white); }
 .links li { border-bottom: 1px solid var(--line); }
 .links li:first-child { border-top: 1px solid var(--line); }

@@ -1,6 +1,6 @@
 # Scalar
 
-The homepage of Scalar, an agency offering ads, websites and automation in Nigeria.
+The homepage of Scalar, an agency that builds websites and automation in Nigeria.
 
 - Words, services and questions: `lib/site.ts`
 - Colours: the top of `app/globals.css`

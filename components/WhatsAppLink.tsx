@@ -10,7 +10,7 @@ type Props = {
 export default function WhatsAppLink({
   children,
   className = "button",
-  message = "Hello Scalar, I want more customers for my business.",
+  message = "Hello Scalar, I want a website for my business.",
 }: Props) {
   return (
     <a

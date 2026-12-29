@@ -3,7 +3,7 @@ export const sharePicture = {
   url: "/share.jpg",
   width: 1200,
   height: 630,
-  alt: "Scalar. We build your website, then bring customers to it.",
+  alt: "Scalar. We build websites that take work off your hands.",
 };
 
 export const shareDetails = {

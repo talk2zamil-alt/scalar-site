@@ -11,7 +11,7 @@ export default function Footer() {
         <div className="contact">
           <div>
             <h2>
-              Tell us what you sell. We will show you how to sell more of it.
+              Tell us what slows your business down. We will send you a plan.
             </h2>
             <p className="lead">
               Send a message and you get a written plan and price before you
@@ -29,7 +29,7 @@ export default function Footer() {
           <dl className="contact-card">
             <div>
               <dt>Put in your message</dt>
-              <dd>What you sell, where you are and what you want more of</dd>
+              <dd>What you do, where you are and what you still do by hand</dd>
             </div>
             <div>
               <dt>Email</dt>
@@ -61,7 +61,7 @@ export default function Footer() {
               Instagram
             </a>
           </nav>
-          <p>Digital growth agency for Nigerian brands</p>
+          <p>Websites and automation for Nigerian businesses</p>
         </div>
       </div>
     </footer>

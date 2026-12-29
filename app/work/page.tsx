@@ -4,7 +4,7 @@ import { getPosts } from "@/lib/posts";
 
 export const metadata: Metadata = {
   title: "Our work",
-  description: "Open and test Spice Route Kitchen, the demo booking website by Scalar, a digital marketing agency in Nigeria.",
+  description: "Open and test Spice Route Kitchen, the demo booking website by Scalar, a website and automation agency in Nigeria.",
   alternates: { canonical: "/work/" },
 };
 

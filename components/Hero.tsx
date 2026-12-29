@@ -9,12 +9,12 @@ export default function Hero() {
   return (
     <>
       <section className="wide hero">
-        <h1>We build your website, then bring customers to it.</h1>
+        <h1>We build websites that take work off your hands.</h1>
         <div className="hero-row">
           <p className="lead">
-            We run Meta and Google ads and build websites for shops, clinics,
-            restaurants, schools, property and event brands across Nigeria.
-            Websites cost {servicePrice("websites").toLowerCase()}.
+            Scalar builds websites and automation for businesses across
+            Nigeria. Your website can answer questions, take bookings and keep
+            the records while you get on with your day. Websites cost {servicePrice("websites").toLowerCase()}.
           </p>
           <div className="buttons">
             <WhatsAppLink>Get a price on WhatsApp</WhatsAppLink>
@@ -25,8 +25,8 @@ export default function Hero() {
         </div>
         <ul className="ticks">
           <li>Price in writing first</li>
-          <li>Your ad account stays yours</li>
-          <li>Ads checked every week</li>
+          <li>You test it before it goes live</li>
+          <li>Your web address stays yours</li>
         </ul>
       </section>
 
@@ -50,9 +50,9 @@ export default function Hero() {
           <div className="showcase-text">
             <h2>Spice Route Kitchen</h2>
             <p>
-              Our demo website for a restaurant that does not exist. It takes bookings, answers questions
-              with an AI assistant and sends every booking to the owner&apos;s
-              email and Google Sheet.
+              Our demo website for a restaurant that does not exist. It takes
+              bookings, answers questions with an AI assistant and sends every
+              booking to the owner&apos;s email and Google Sheet.
             </p>
             <div className="card-links">
               <a

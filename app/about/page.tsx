@@ -7,7 +7,7 @@ import { promises, services, tools } from "@/lib/site";
 export const metadata: Metadata = {
   title: "About Scalar",
   description:
-    "Scalar is a digital marketing and web agency in Nigeria. We run Meta and Google ads, build websites and set up AI tools for established businesses.",
+    "Scalar is a website and automation agency in Nigeria. We build websites for established businesses and automate the work behind them.",
   alternates: { canonical: "/about/" },
 };
 
@@ -15,19 +15,18 @@ export default function AboutPage() {
   return (
     <>
       <section className="wide section page-top about-top">
-        <h1>One agency for your website and your customers.</h1>
+        <h1>One agency for your website and the work behind it.</h1>
         <div className="about">
           <p className="lead">
-            Scalar is a digital marketing and web agency in Nigeria, started in
-            2026. Most businesses hire one company for the website and another
-            for the marketing, then stand between the two. We take
-            responsibility for both.
+            Scalar is a website and automation agency in Nigeria, started in
+            2026. A website can look good and still leave you answering the
+            same questions and copying bookings by hand. We build the website
+            and the automation together.
           </p>
           <p>
-            We work with owners of established businesses who want more
-            customers and a clear answer on what their money is doing: shops,
-            clinics, restaurants, schools, property and event brands across
-            Nigeria.
+            We work with owners of established businesses who want a website
+            that earns its place and less admin every day: shops, clinics,
+            restaurants, schools, property and event brands across Nigeria.
           </p>
         </div>
       </section>
